@@ -218,6 +218,18 @@ html,body {
     transition: background-color 0.3s ease;
 }
 
+/* Feedback de validación */
+.is-invalid {
+    border: 2px solid #e05b4b !important;
+    box-shadow: 0 0 0 3px rgba(224,91,75,0.08);
+}
+
+.just-validate-error {
+    color: #e05b4b;
+    font-size: 1.4rem;
+    margin-top: 0.6rem;
+}
+
 .boton:hover {
     background-color: var(--color-marron);
 }
